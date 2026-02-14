@@ -104,7 +104,7 @@
 <script>
 (function(){
   const acceptedAnswers = new Set(["gabriella"]);
-  const spotifyUrl = "https://open.spotify.com/playlist/5TdTct7MikzG8YbXDWKF3w";
+  const playlistUrl = "https://music.apple.com/id/playlist/can-i-show-my-love-for-you/pl.u-aZb0N54I1q801Ke";
   const letterContent =
   `on this day full of love, i just want to say how grateful i am for you. bukan cuma karena ini valentine, tapi karena setiap hari sama kamu tuh always feels a little bit better. i’m really happy i get to call you mine, and sometimes aku masih mikir… how did i even get this lucky?
   
@@ -158,7 +158,7 @@ being with you feels calm, feels warm, feels like i don’t have to pretend to b
     letterBox.setAttribute('aria-hidden','false');
     letterInner.innerHTML = '';
     tryPlayAndFade();
-    startTypewriter(letterContent, letterInner, 100, ()=> {
+    startTypewriter(letterContent, letterInner, 60, ()=> {
       responseArea.classList.remove('hidden');
       responseButtons.classList.remove('hidden');
       setTimeout(()=> {
@@ -236,7 +236,7 @@ being with you feels calm, feels warm, feels like i don’t have to pretend to b
     afterResponse.style.display = 'block';
     afterResponse.textContent = message;
     openPlaylistBtn.classList.remove('hidden');
-    openPlaylistBtn.addEventListener('click', ()=> { window.open(spotifyUrl,'_blank'); }, { once: true });
+    openPlaylistBtn.addEventListener('click', ()=> { window.open(playlistUrl,'_blank'); }, { once: true });
   }
 
   playMusicBtn.classList.add('hidden');
